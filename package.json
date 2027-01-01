@@ -23,5 +23,9 @@
     "stylelint:fix": "stylelint --fix Forest.css ForestDark.css",
     "prettier": "prettier -c Forest.css ForestDark.css tlbdata/blackaupremacy.css",
     "prettier:fix": "prettier -w Forest.css ForestDark.css tlbdata/blackaupremacy.css"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "@swc/core@1.16.32": true
   }
 }
