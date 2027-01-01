@@ -10,10 +10,10 @@
     "url": "https://github.com/deepforestclub/foresttheme"
   },
   "devDependencies": {
-    "minify": "^9.2.0",
-    "prettier": "^2.8.7",
-    "stylelint": "^15.10.1",
-    "stylelint-config-standard": "^32.0.0"
+    "minify": "^15.3.1",
+    "prettier": "^3.10.3",
+    "stylelint": "^18.3.0",
+    "stylelint-config-standard": "^41.1.0"
   },
   "scripts": {
     "build": "./build.sh",
@@ -23,5 +23,9 @@
     "stylelint:fix": "stylelint --fix Forest.css ForestDark.css",
     "prettier": "prettier -c Forest.css ForestDark.css tlbdata/blackaupremacy.css",
     "prettier:fix": "prettier -w Forest.css ForestDark.css tlbdata/blackaupremacy.css"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "@swc/core@1.16.32": true
   }
 }
